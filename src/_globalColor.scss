@@ -3,9 +3,9 @@ Certain colors are used for different and multiply types of elements.
 For greater control over colors visit each components .scss file. */
 
 // button colors
-$buttonColor: #55198b;
-$buttonHover: #8c43ce;
-$topButtonHover: #000;
+$buttonColor: #6366f1;
+$buttonHover: #8b5cf6;
+$topButtonHover: #4f46e5;
 
 // text colors light theme
 $titleColor: #000000;
@@ -68,19 +68,22 @@ $blogCardHoverSmallColor: rgba(255, 255, 255, 0.8);
 $headerHoverBG: #f4f4f4;
 $contactDetailHoverTS: #b5b5b5;
 
+// progress bar and skills
+$progressBarSpanBG: #6366f1;
+$skillsColor: #6366f1;
+
 // misc backgrounds
-$progressBarSpanBG: #aaa5ff;
 $iconBackground: #333;
 $appHeaderBG: #282c34;
 
 // misc colors
-$skillsColor: #645beb;
-$appLink: #09d3ac;
+$skillsColor: #6366f1;
+$appLink: #10b981;
 
 // social media icons
 $faceBook: #3b5998;
 $linkedin: #0e76a8;
-$github: #333;
+$github: #24292e;
 $gitlab: #fca326;
 $google: #ea4335;
 $twitter: #1da1f2;

@@ -20,43 +20,47 @@ const illustration = {
 };
 
 const greeting = {
-  username: "Saad Pasta",
-  title: "Hi all, I'm Saad",
+  username: "Tran Van Tri",
+  title: "Hi all, I'm Tri",
   subTitle: emoji(
-    "A passionate Full Stack Software Developer 🚀 having an experience of building Web and Mobile applications with JavaScript / Reactjs / Nodejs / React Native and some other cool libraries and frameworks."
+    "A passionate Fullstack Software Developer 🚀 with 5+ years of experience building applications, including POS systems for nail salon businesses. Experienced in Flutter mobile development, RESTful APIs, and SQL databases."
   ),
   resumeLink:
-    "https://drive.google.com/file/d/1ofFdKF_mqscH8WvXkSObnVvC9kK7Ldlu/view?usp=sharing", // Set to empty to hide the button
-  displayGreeting: true // Set false to hide this section, defaults to true
+    "https://drive.google.com/file/d/1z8V-3borL3nXAHBcRKCsxikbJzmiFq9a/view?usp=sharing",
+  displayGreeting: true
 };
 
 // Social Media Links
 
 const socialMediaLinks = {
-  github: "https://github.com/saadpasta",
-  linkedin: "https://www.linkedin.com/in/saadpasta/",
-  gmail: "saadpasta70@gmail.com",
-  gitlab: "https://gitlab.com/saadpasta",
-  facebook: "https://www.facebook.com/saad.pasta7",
-  medium: "https://medium.com/@saadpasta",
-  stackoverflow: "https://stackoverflow.com/users/10422806/saad-pasta",
+  github: "https://github.com/tranvantri170399",
+  linkedin: "https://www.linkedin.com/in/tri-tran-2baa821b3/",
+  gmail: "tranvantri.170399@gmail.com",
+  // gitlab: "https://gitlab.com/tranvantri170399", // Uncomment if you have GitLab
+  // facebook: "https://www.facebook.com/tranvantri.170399", // Uncomment if you want to add Facebook
+  // medium: "https://medium.com/@tranvantri170399", // Uncomment if you have Medium
   // Instagram, Twitter and Kaggle are also supported in the links!
-  // To customize icons and social links, tweak src/components/SocialMedia
-  display: true // Set true to display this section, defaults to false
+  display: true
 };
 
 // Skills Section
 
 const skillsSection = {
   title: "What I do",
-  subTitle: "CRAZY FULL STACK DEVELOPER WHO WANTS TO EXPLORE EVERY TECH STACK",
+  subTitle: "FULLSTACK SOFTWARE DEVELOPER WITH EXPERTISE IN MOBILE & WEB DEVELOPMENT",
   skills: [
     emoji(
-      "⚡ Develop highly interactive Front end / User Interfaces for your web and mobile applications"
+      "⚡ Develop cross-platform mobile applications using Flutter for Android and iOS"
     ),
-    emoji("⚡ Progressive Web Applications ( PWA ) in normal and SPA Stacks"),
+    emoji("⚡ Build robust RESTful APIs and backend services with Java/Spring Boot"),
     emoji(
-      "⚡ Integration of third party services such as Firebase/ AWS / Digital Ocean"
+      "⚡ Create responsive web applications using Vue.js, ReactJS and modern JavaScript"
+    ),
+    emoji(
+      "⚡ Design and optimize SQL databases with MySQL, PostgreSQL and SQL Server"
+    ),
+    emoji(
+      "⚡ Implement end-to-end systems from frontend UI to backend services"
     )
   ],
 
@@ -73,24 +77,40 @@ https://fontawesome.com/icons?d=gallery */
       fontAwesomeClassname: "fab fa-css3-alt"
     },
     {
-      skillName: "sass",
-      fontAwesomeClassname: "fab fa-sass"
-    },
-    {
       skillName: "JavaScript",
       fontAwesomeClassname: "fab fa-js"
+    },
+    {
+      skillName: "vuejs",
+      fontAwesomeClassname: "fab fa-vuejs"
     },
     {
       skillName: "reactjs",
       fontAwesomeClassname: "fab fa-react"
     },
     {
-      skillName: "nodejs",
-      fontAwesomeClassname: "fab fa-node"
+      skillName: "flutter",
+      fontAwesomeClassname: "fas fa-mobile-alt"
     },
     {
-      skillName: "swift",
-      fontAwesomeClassname: "fab fa-swift"
+      skillName: "android",
+      fontAwesomeClassname: "fab fa-android"
+    },
+    {
+      skillName: "apple",
+      fontAwesomeClassname: "fab fa-apple"
+    },
+    {
+      skillName: "java",
+      fontAwesomeClassname: "fab fa-java"
+    },
+    {
+      skillName: "spring",
+      fontAwesomeClassname: "fas fa-leaf"
+    },
+    {
+      skillName: "nodejs",
+      fontAwesomeClassname: "fab fa-node"
     },
     {
       skillName: "npm",
@@ -101,20 +121,28 @@ https://fontawesome.com/icons?d=gallery */
       fontAwesomeClassname: "fas fa-database"
     },
     {
-      skillName: "aws",
-      fontAwesomeClassname: "fab fa-aws"
-    },
-    {
-      skillName: "firebase",
-      fontAwesomeClassname: "fas fa-fire"
-    },
-    {
-      skillName: "python",
-      fontAwesomeClassname: "fab fa-python"
+      skillName: "mysql",
+      fontAwesomeClassname: "fas fa-database"
     },
     {
       skillName: "docker",
       fontAwesomeClassname: "fab fa-docker"
+    },
+    {
+      skillName: "git",
+      fontAwesomeClassname: "fab fa-git-alt"
+    },
+    {
+      skillName: "github",
+      fontAwesomeClassname: "fab fa-github"
+    },
+    {
+      skillName: "kotlin",
+      fontAwesomeClassname: "fas fa-code"
+    },
+    {
+      skillName: "swift",
+      fontAwesomeClassname: "fab fa-swift"
     }
   ],
   display: true // Set false to hide this section, defaults to true
@@ -123,26 +151,18 @@ https://fontawesome.com/icons?d=gallery */
 // Education Section
 
 const educationInfo = {
-  display: true, // Set false to hide this section, defaults to true
+  display: true,
   schools: [
     {
-      schoolName: "Harvard University",
-      logo: require("./assets/images/harvardLogo.png"),
-      subHeader: "Master of Science in Computer Science",
-      duration: "September 2017 - April 2019",
-      desc: "Participated in the research of XXX and published 3 papers.",
+      schoolName: "FPT Polytechnic College",
+      logo: require("./assets/images/FPT_Polytechnic.png"),
+      subHeader: "Bachelor of Software Engineering",
+      duration: "August 2018 - January 2021",
+      desc: "GPA: 8.0/10. Students with Good Academic Records (2018-2021)",
       descBullets: [
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
+        "Focused on Software Engineering and Web Development",
+        "Strong foundation in programming languages and database management"
       ]
-    },
-    {
-      schoolName: "Stanford University",
-      logo: require("./assets/images/stanfordLogo.png"),
-      subHeader: "Bachelor of Science in Computer Science",
-      duration: "September 2013 - April 2017",
-      desc: "Ranked top 10% in the program. Took courses about Software Engineering, Web Security, Operating Systems, ...",
-      descBullets: ["Lorem ipsum dolor sit amet, consectetur adipiscing elit"]
     }
   ]
 };
@@ -150,53 +170,81 @@ const educationInfo = {
 // Your top 3 proficient stacks/tech experience
 
 const techStack = {
-  viewSkillBars: true, //Set it to true to show Proficiency Section
+  viewSkillBars: true,
   experience: [
     {
-      Stack: "Frontend/Design", //Insert stack or technology you have experience in
-      progressPercentage: "90%" //Insert relative proficiency in percentage
+      Stack: "Mobile Development",
+      progressPercentage: "95%"
     },
     {
-      Stack: "Backend",
-      progressPercentage: "70%"
+      Stack: "Backend Development",
+      progressPercentage: "85%"
     },
     {
-      Stack: "Programming",
-      progressPercentage: "60%"
+      Stack: "Frontend Development",
+      progressPercentage: "80%"
+    },
+    {
+      Stack: "Database Management",
+      progressPercentage: "75%"
     }
   ],
-  displayCodersrank: false // Set true to display codersrank badges section need to changes your username in src/containers/skillProgress/skillProgress.js:17:62, defaults to false
+  displayCodersrank: false
 };
 
 // Work experience section
 
 const workExperiences = {
-  display: true, //Set it to true to show workExperiences Section
+  display: true,
   experience: [
     {
-      role: "Software Engineer",
-      company: "Facebook",
-      companylogo: require("./assets/images/facebookLogo.png"),
-      date: "June 2018 – Present",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      role: "Full-Stack Developer",
+      company: "Level 3 Tek",
+      companylogo: require("./assets/images/level3tek.jpg"),
+      date: "January 2021 – February 2026",
+      desc: "Developed and maintained POS application for nail salons using Flutter, implemented native Android modules in Kotlin with MVVM architecture.",
       descBullets: [
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
+        "Released and maintained apps on Google Play and Apple App Store",
+        "Implemented native iOS features and platform-specific functionality through Swift integration",
+        "Integrated Bluetooth receipt printers and iOS device capabilities",
+        "Built POS features: appointment booking, billing, receipt printing, payment management",
+        "Implemented state management using Provider, Bloc, and GetX",
+        "Debugged and enhanced Java-based backend APIs, improving data flow and system reliability"
       ]
     },
     {
-      role: "Front-End Developer",
-      company: "Quora",
-      companylogo: require("./assets/images/quoraLogo.png"),
-      date: "May 2017 – May 2018",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      role: "Java Developer",
+      company: "Education Management System Project",
+      companylogo: require("./assets/images/educationSystem.png"),
+      date: "August 2020 – October 2020",
+      desc: "Built web application using Spring Boot with SQL Server and Hibernate database.",
+      descBullets: [
+        "Developed backend services using Spring Boot framework",
+        "Implemented database using SQL Server and Hibernate ORM",
+        "Created frontend using HTML5, CSS3, Bootstrap, and JavaScript"
+      ]
     },
     {
-      role: "Software Engineer Intern",
-      company: "Airbnb",
-      companylogo: require("./assets/images/airbnbLogo.png"),
-      date: "Jan 2015 – Sep 2015",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      role: "Front-End Developer Intern",
+      company: "Datviet Software",
+      companylogo: require("./assets/images/datviet.png"),
+      date: "August 2020 – October 2020",
+      desc: "Built a website sales MEKO using modern web technologies.",
+      descBullets: [
+        "Developed responsive frontend using HTML, CSS, Bootstrap, and JavaScript",
+        "Implemented e-commerce features and user interface components"
+      ]
+    },
+    {
+      role: "Tutor - SQL Server",
+      company: "FPT Polytechnic College",
+      logo: require("./assets/images/FPT_Polytechnic.png"),
+      date: "January 2020 – April 2020",
+      desc: "Teaching Assistant for SQL Server courses.",
+      descBullets: [
+        "Supported students in learning SQL Server database concepts",
+        "Assisted with database design and query optimization"
+      ]
     }
   ]
 };
@@ -213,33 +261,43 @@ const openSource = {
 
 const bigProjects = {
   title: "Big Projects",
-  subtitle: "SOME STARTUPS AND COMPANIES THAT I HELPED TO CREATE THEIR TECH",
+  subtitle: "MAJOR PROJECTS THAT I HELPED TO CREATE AND MAINTAIN",
   projects: [
     {
-      image: require("./assets/images/saayaHealthLogo.webp"),
-      projectName: "Saayahealth",
-      projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
+      image: require("./assets/images/posSystem.webp"), // Temporary using existing image
+      projectName: "POS System for Nail Salons",
+      projectDesc: "A comprehensive Point of Sale system built with Flutter for nail salon businesses, featuring appointment booking, payment processing, and receipt printing.",
       footerLink: [
         {
-          name: "Visit Website",
-          url: "http://saayahealth.com/"
+          name: "View Project",
+          url: "https://www.level3tek.com/" // Update with actual project link
         }
-        //  you can add extra buttons here.
       ]
     },
     {
-      image: require("./assets/images/nextuLogo.webp"),
-      projectName: "Nextu",
-      projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
+      image: require("./assets/images/educationSystem.png"),
+      projectName: "Education Management System",
+      projectDesc: "Web-based education management system built with Spring Boot, featuring student management, course tracking, and administrative tools.",
       footerLink: [
         {
-          name: "Visit Website",
-          url: "http://nextu.se/"
+          name: "View Project",
+          url: "https://github.com/tranvantri170399" // Update with actual project link
+        }
+      ]
+    },
+    {
+      image: require("./assets/images/thiet-ke-landing-page-spa-2.jpg"),
+      projectName: "MEKO E-commerce Platform",
+      projectDesc: "E-commerce website for MEKO sales, built with modern frontend technologies and responsive design.",
+      footerLink: [
+        {
+          name: "View Project",
+          url: "https://github.com/tranvantri170399" // Update with actual project link
         }
       ]
     }
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: true
 };
 
 // Achievement Section
@@ -248,59 +306,53 @@ const bigProjects = {
 const achievementSection = {
   title: emoji("Achievements And Certifications 🏆 "),
   subtitle:
-    "Achievements, Certifications, Award Letters and Some Cool Stuff that I have done !",
+    "Academic Excellence and Professional Achievements",
 
   achievementsCards: [
     {
-      title: "Google Code-In Finalist",
+      title: "Students with Good Academic Records",
       subtitle:
-        "First Pakistani to be selected as Google Code-in Finalist from 4000 students from 77 different countries.",
-      image: require("./assets/images/codeInLogo.webp"),
-      imageAlt: "Google Code-In Logo",
+        "Recognized for outstanding academic performance at FPT Polytechnic College from 2018-2021 with GPA of 8.0/10.",
+      image: require("./assets/images/codeInLogo.webp"), // Temporary using existing image
+      imageAlt: "FPT Academic Achievement",
       footerLink: [
         {
-          name: "Certification",
-          url: "https://drive.google.com/file/d/0B7kazrtMwm5dYkVvNjdNWjNybWJrbndFSHpNY2NFV1p4YmU0/view?usp=sharing"
-        },
-        {
-          name: "Award Letter",
-          url: "https://drive.google.com/file/d/0B7kazrtMwm5dekxBTW5hQkg2WXUyR3QzQmR0VERiLXlGRVdF/view?usp=sharing"
-        },
-        {
-          name: "Google Code-in Blog",
-          url: "https://opensource.googleblog.com/2019/01/google-code-in-2018-winners.html"
+          name: "Certificate",
+          url: "#" // Update with actual certificate link
         }
       ]
     },
     {
-      title: "Google Assistant Action",
+      title: "Full-Stack Development Excellence",
       subtitle:
-        "Developed a Google Assistant Action JavaScript Guru that is available on 2 Billion devices world wide.",
-      image: require("./assets/images/googleAssistantLogo.webp"),
-      imageAlt: "Google Assistant Action Logo",
+        "Successfully delivered multiple full-stack projects including POS systems, e-commerce platforms, and education management systems.",
+      image: require("./assets/images/googleAssistantLogo.webp"), // Temporary using existing image
+      imageAlt: "Full-Stack Development",
       footerLink: [
         {
-          name: "View Google Assistant Action",
-          url: "https://assistant.google.com/services/a/uid/000000100ee688ee?hl=en"
+          name: "View Projects",
+          url: "https://github.com/tranvantri170399"
         }
       ]
     },
-
     {
-      title: "PWA Web App Developer",
-      subtitle: "Completed Certifcation from SMIT for PWA Web App Development",
-      image: require("./assets/images/pwaLogo.webp"),
-      imageAlt: "PWA Logo",
+      title: "Mobile App Development",
+      subtitle: "Published and maintained mobile applications on both Google Play Store and Apple App Store with positive user feedback.",
+      image: require("./assets/images/pwaLogo.webp"), // Temporary using existing image
+      imageAlt: "Mobile Development",
       footerLink: [
-        {name: "Certification", url: ""},
         {
-          name: "Final Project",
-          url: "https://pakistan-olx-1.firebaseapp.com/"
+          name: "App Store",
+          url: "#" // Update with actual app store link
+        },
+        {
+          name: "Google Play",
+          url: "#" // Update with actual play store link
         }
       ]
     }
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: false
 };
 
 // Blogs Section
@@ -324,7 +376,7 @@ const blogSection = {
         "React is a JavaScript library for building User Interface. It is maintained by Facebook and a community of individual developers and companies."
     }
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: false // Set false to hide this section, defaults to true
 };
 
 // Talks Sections
@@ -343,20 +395,7 @@ const talkSection = {
       event_url: "https://www.facebook.com/events/2339906106275053/"
     }
   ],
-  display: true // Set false to hide this section, defaults to true
-};
-
-// Podcast Section
-
-const podcastSection = {
-  title: emoji("Podcast 🎙️"),
-  subtitle: "I LOVE TO TALK ABOUT MYSELF AND TECHNOLOGY",
-
-  // Please Provide with Your Podcast embeded Link
-  podcast: [
-    "https://anchor.fm/codevcast/embed/episodes/DevStory---Saad-Pasta-from-Karachi--Pakistan-e9givv/a-a15itvo"
-  ],
-  display: true // Set false to hide this section, defaults to true
+  display: false // Set false to hide this section, defaults to true
 };
 
 // Resume Section
@@ -371,19 +410,19 @@ const resumeSection = {
 const contactInfo = {
   title: emoji("Contact Me ☎️"),
   subtitle:
-    "Discuss a project or just want to say hi? My Inbox is open for all.",
-  number: "+92-0000000000",
-  email_address: "saadpasta70@gmail.com"
+    "Interested in collaboration or have a project in mind? Feel free to reach out!",
+  number: "+84-968866851",
+  email_address: "tranvantri.170399@gmail.com"
 };
 
 // Twitter Section
 
 const twitterDetails = {
-  userName: "twitter", //Replace "twitter" with your twitter username without @
-  display: true // Set true to display this section, defaults to false
+  userName: "tranvantri170399", //Replace with your twitter username without @
+  display: false // Set to true if you want to display Twitter section
 };
 
-const isHireable = false; // Set false if you are not looking for a job. Also isHireable will be display as Open for opportunities: Yes/No in the GitHub footer
+const isHireable = true; // Set true if you are looking for a job
 
 export {
   illustration,
@@ -399,7 +438,6 @@ export {
   achievementSection,
   blogSection,
   talkSection,
-  podcastSection,
   contactInfo,
   twitterDetails,
   isHireable,
